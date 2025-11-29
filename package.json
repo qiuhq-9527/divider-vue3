@@ -1,6 +1,6 @@
 {
   "name": "divider-vue3",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "A flexible Vue 3 draggable divider component for resizable panels",
   "author": "qiuhq9527@gmail.com",
   "license": "MIT",
