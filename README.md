@@ -7,7 +7,7 @@
 
 ## 演示
 
-![演示视频](./public/video.mp4)
+![演示动画](./public/show.gif)
 
 ## 快速开始
 
