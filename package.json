@@ -1,0 +1,57 @@
+{
+  "name": "divider-vue3",
+  "version": "1.0.5",
+  "description": "A flexible Vue 3 draggable divider component for resizable panels",
+  "author": "qiuhq9527@gmail.com",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./dist/divider-vue3.css": "./dist/divider-vue3.css",
+    "./Divider": {
+      "import": "./dist/components/Dvider.vue",
+      "types": "./dist/components/Dvider.vue"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "divider",
+    "resizable",
+    "draggable",
+    "split",
+    "panel"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qiuhq-9527/divider-vue3"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vite-plugin-css-injected-by-js": "^3.5.2",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.24",
+    "vue-tsc": "^3.1.4"
+  }
+}
